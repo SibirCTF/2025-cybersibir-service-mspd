@@ -23,6 +23,7 @@ services:
     volumes:
       - ./ctf01d-automation-training/data:/app/data
       - ./checker_mspd:/app/checker_mspd
+      - ./www:/app/www
     restart: unless-stopped
     networks:
       - ctf01d_automation_training_net
